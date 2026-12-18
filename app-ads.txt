@@ -163,3 +163,8 @@ xandr.com, 17779, RESELLER
 xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+# Added on 2026-12-18 (Duotter launch): sellers Unity listed as missing in Organization settings > App-ads.txt.
+monetrix.ai, 10761, RESELLER
+playdigo.com, 1965, RESELLER
+start.io, 131192070, RESELLER
+undertone.com, 4325, RESELLER
