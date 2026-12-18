@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>À deux · invitation</title>
+<title>Duotter · invitation</title>
 <meta name="description" content="Un puzzle de logique avec des loutres, à jouer avec tes amis.">
 <meta name="robots" content="noindex">
 <style>
@@ -27,7 +27,7 @@
 <main>
   <div class="card">
     <img src="loutres.png" alt="Deux loutres qui se tiennent la patte" width="540" height="300">
-    <h1 id="title">Ton ami t'invite sur À deux</h1>
+    <h1 id="title">Ton ami t'invite sur Duotter</h1>
     <p>Un puzzle de logique avec des loutres.</p>
     <a class="play" id="play" href="https://play.google.com/store/apps/details?id=com.arcailstudio.together">Installer sur Google Play</a>
     <div class="code" id="code" hidden>Tu as déjà le jeu ? Il s'ouvre tout seul.<br>Sinon, ajoute ce code dans Amis :<br><b id="value"></b></div>
@@ -35,14 +35,14 @@
   <footer>Arcail² Studio · <a href="https://arcail2studio.github.io/Together-privacy/">Confidentialité</a></footer>
 </main>
 <script>
-  // Beta 2 of À deux (the referral): the friend code and name from the link; the Play Store keeps the code for the game to read
+  // Beta 2 of Duotter, formerly À deux (the referral): the friend code and name from the link; the Play Store keeps the code for the game to read
   // at its first launch (Install Referrer: referrer=c%3D<code>). The code is checked against the game's alphabet before use.
   (function () {
     var q = new URLSearchParams(location.search);
     var code = (q.get("c") || "").toUpperCase();
     var name = (q.get("n") || "").trim().slice(0, 24);
     if (!/^[ABCDEFGHJKLMNPQRSTUVWXYZ23456789]{6}$/.test(code)) return;
-    if (name) document.getElementById("title").textContent = name + " t'invite sur À deux";
+    if (name) document.getElementById("title").textContent = name + " t'invite sur Duotter";
     document.getElementById("play").href = "https://play.google.com/store/apps/details?id=com.arcailstudio.together&referrer=" + encodeURIComponent("c=" + code);
     document.getElementById("value").textContent = code;
     document.getElementById("code").hidden = false;
